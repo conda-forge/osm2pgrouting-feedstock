@@ -10,7 +10,7 @@ source:
   sha256: cb65b8f917efb91033e9121414d962527ec5cb2eafc2a6d18a9aee221f7362f6
 
 build:
-  number: 0
+  number: 1
   skip: true  # [not linux]
   script:
     - |
