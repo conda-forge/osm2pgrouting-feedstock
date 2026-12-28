@@ -19,7 +19,7 @@ expat:
 libboost_devel:
 - '1.90'
 libpq:
-- '18'
+- '19'
 target_platform:
 - linux-64
 zip_keys:
